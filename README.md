@@ -1,93 +1,114 @@
-# 🧰 Meridi Tools
+# 🎮 MeridiPlay
 
-**A little toolbox with no ads, no sign-up and no uploads.**<br>
-広告なし・登録なし・通信なしの、小さな道具箱。アプリが有料になったり、広告だらけになったりして困った人のための道具を、少しずつ詰めていきます。
+**18 free browser games — no ads, no sign-up.**<br>
+広告なし・登録なしで遊べる、18 種類の無料ブラウザゲーム集です。
 
-Each tool was built from real-life experience, together with AI, through a lot of trial and error.<br>
-どの道具も、自分の実体験をもとに、AI と一緒に試行錯誤しながら作りました。
+Each game was built from real-life experience, together with AI, through a lot of trial and error.<br>
+どのゲームも、自分の実体験をもとに、AI と一緒に試行錯誤しながら作りました。
 
-👉 **[Open Meridi Tools](https://meridibrand.com/tools/)**
+▶ **Play now → https://meridibrand.com/play/**
 
-## Tools / 道具
-| Tool | What it does | Open |
-|---|---|---|
-| 💸 **Split Bill & Tip** / 割り勘・精算＆チップ | Quick split (amount ÷ people), round up to 10 / 100 / 500 / 1,000, tick off who has paid, who owes whom in the fewest payments, tipping guide for 13 countries/regions, share link, print — great for year-end parties (忘年会・飲み会の幹事に) | [tools/split](https://meridibrand.com/tools/split/) |
-| ⏱ **Timer & Scoreboard** | Six looks (F1, ice hockey, basketball, track, flip clock, hourglass), countdown, lap stopwatch, Tabata / HIIT / boxing intervals, two-team scoreboard | [tools/timer](https://meridibrand.com/tools/timer/) |
-| ✂️ **Text Cleaner** | Full-width ⇔ half-width, address clean-up, find & remove invisible characters (ZWSP, BOM, smart quotes), PDF line breaks, accents & Unicode normalization, regex replace, character counter | [tools/text](https://meridibrand.com/tools/text/) |
-| 🎲 **TRPG Dice Roller** | Dice notation (2d6+3, 4d6kh3, 3d6!, 5d10>=8, 4dF), 3D rolling d6, live probability chart, Call of Cthulhu 7e skill rolls, D&D advantage / DC, ability scores, macros, history | [tools/dice](https://meridibrand.com/tools/dice/) |
-| 🔳 **QR Code Maker** | Direct QR codes that never expire — URL, text, Wi-Fi, contact, email, phone, SMS; colours, rounded dots, a 🐾 in the middle; PNG & SVG | [tools/qr](https://meridibrand.com/tools/qr/) |
-| 📍 **Photo Location Remover** | See GPS location, date, camera, owner name & serials hidden in photos, then remove them without losing quality — nothing is uploaded | [tools/photo](https://meridibrand.com/tools/photo/) |
-| 📇 **Punch** / 勤怠と時給計算 | Log shifts on a calendar (start / end / break, or total hours), overnight shifts, saved shift presets, plan → ✅ one-tap confirm, up to 8 workplaces, 32 currencies, 🇯🇵 Japan's legal premiums (night / overtime / holiday) or ✏️ your own rules, "if I keep working like this" outlook, ⚖️ compare with a new job offer, CSV | [tools/punch](https://meridibrand.com/tools/punch/) |
-| 📅 **Days** / 記念日・カウントダウン | 6 tabs — ⏳ Countdown, 💞 Anniversary (milestones & yearly), 🐾 Our pet (age in human years, rough guide), 🌈 Memorial days, 🔢 Days between (weekdays), 🎌 Japanese era, age & zodiac; 📅 .ics export with yearly / monthly repeats | [tools/days](https://meridibrand.com/tools/days/) |
+> No Ads. No Subscriptions. Just Play.
 
-## Privacy
-No ads, no sign-up, no tracking cookies. Nothing you type, paste or roll leaves your browser (a Split share link only goes to whoever you send it to — nothing is stored on a server). Your records in Punch and Days are saved on this device only. We only count page views with [GoatCounter](https://www.goatcounter.com/).
+---
 
-## Feedback
-This toolbox grows with you — ideas, TRPG rules, anything awkward: 💬 [Discussions](https://github.com/meridi-support/meridi-square/discussions) (日本語でも OK)
+## Games / ゲーム
+| Category | Games |
+|---|---|
+| 🎲 Decide & Split / 決める・分ける | Teams & Tournament (with ⚽ League), Roulette Wheel, Coin Toss, Bingo |
+| 🃏 Casino / カジノ | Casino 21 (Blackjack), Baccarat, Video Poker, Big Six, Sic Bo, Cho-Han, High & Low |
+| 🔮 Fortune / 占い | Omikuji, Cat Tarot, Mahjong Oracle |
+| 🍬 Retro Candy Shop / 駄菓子屋レトロ | 10-Yen Game (8 machines), Cat Jan-Ken |
+| 🎴 Table Games / 日本と世界の遊び | Concentration, Shut the Box |
 
-☕ [Buy Me a Coffee](https://buymeacoffee.com/meridius)
+## Features / 特長
+- 🌐 日本語 / English
+- 🌙 Dark theme (black × neon green) ・ ☀️ Normal theme
+- 🏆 Teams, group stages, full leagues and brackets — just type the names<br>
+  チーム分け・予選リーグ・リーグ戦・トーナメント表まで、名前を入れるだけ
+- 🎓 Strategy trainers and built-in guides (Casino 21, Video Poker, Baccarat, Sic Bo, Shut the Box)
+- 🃏 Casino 21: up to 7 seats with AI players, 🏆 tournament mode, table limits, payout table, 6 / 8 decks or hand-held peek tables, landscape & fullscreen<br>
+  カジノ21：AI と最大7席、🏆 大会モード、テーブルリミット、配当表、6／8デッキと手で配るテーブル（ピーク）、横向き・全画面
+- ⌨️ Keyboard play supported
+- 📦 Each game is a single HTML file
 
-## Other tools by Meridi Brand
-📅 [MeridiMeet](https://meridibrand.com/meet/) · 🐾 [MeridiLingo](https://meridibrand.com/lingo/) · 💻 [MeridiSync](https://meridibrand.com/sync/) · 🌌 [MeridiStars](https://meridibrand.com/stars/) · ☁️ [MeridiSkies](https://meridibrand.com/skies/) · 🪨 [MeridiGround](https://meridibrand.com/ground/) · 🌊 [MeridiDepths](https://meridibrand.com/depths/) · 🎮 [MeridiPlay](https://meridibrand.com/play/) · 🧮 [MeridiConvert](https://meridibrand.com/convert/)
+## Privacy / プライバシー
+- No ads, no account, no cookies.
+- Settings and records are stored only in your browser (localStorage).<br>
+  設定や記録は、お使いのブラウザの中だけに保存されます。
+- Only an anonymous page-view count via [GoatCounter](https://www.goatcounter.com/).
+- Chips and medals are for fun only — no real money.<br>
+  ゲーム内のチップやメダルは遊び用で、本物のお金とは関係ありません。
 
 ## Changelog
-### 📝 README update — 2026-12-10
-- Added 📇 Punch and 📅 Days to the tool list (they were missing)
-- Added the v1.2.0 (Punch) and v1.3.0 (Days) changelog entries
-- The MeridiSync link now goes to meridibrand.com/sync/; added ☁️ MeridiSkies to "Other tools"
-- Privacy now says Punch and Days keep records on this device only
-- Added a line that each tool was built from real-life experience, together with AI
+### 🃏 Casino 21 v8.3 — 2026-12-10
+Big table update (v7 → v8.3). / カジノ21 の大きな更新（v7 → v8.3）
+- 🎰 New: shuffle machine scene, cards sliding out of the shoe, discard holder, chip rack, 💝 TIP, 🎥 3D tilted table<br>
+  シャッフル機の場面、シューから出るカード、捨て札ケース、チップラック、💝 TIP、🎥 3D
+- 🟩 Changed: deep green felt with cloth texture and table light, red leather cushion, wooden rail, gold arc lettering, crimson INSURANCE band<br>
+  深い緑のフェルトと布目・照明、赤い革のクッション、木のふち、金色の弧の文字、赤い INSURANCE の帯
+- 🂠 New: our own card-back pattern in red or blue (🐾 in the middle); smoother dealing with shadow and felt sound; quiet chip sounds while you wait<br>
+  オリジナルのカードの裏（赤／青）、ヌルヌルした配り方と音、待っている間のチップの音
+- 🪑 Changed: real table shape and up to 7 seats (AI 🕶 Rex and 🐈 Mike added); a lamp shows whose turn it is<br>
+  本物と同じ形のテーブルと7席（AI に Rex と Mike を追加）、番の席のランプ
+- 🏆 New: tournament mode — 1,000 chips each, 20 hands, leaderboard, elimination, awards<br>
+  大会モード：全員1,000チップ・20ハンド・順位表・脱落・表彰
+- 💰 New: table-limit placard (Normal / Low / High limit); 📋 payout table with explanations<br>
+  テーブルリミットの札（ふつう／低め／ハイリミット）、📋 配当表と説明
+- 🃏 New: 6 / 8 decks, 🤏 1–2 deck hand-held tables with card peeking, 3:2 / 6:5 switch<br>
+  6／8デッキ、🤏 手で配るテーブルとピーク、3:2／6:5 の切り替え
+- ⛶ New: fullscreen + landscape lock where the device allows; table and buttons fit one screen in landscape<br>
+  全画面・横向き固定（対応する端末）、横向きで1画面に収まる
+- 🥤 New: cup holder with free soft drinks (no alcohol) and 😎 sunglasses — just for fun<br>
+  カップホルダーと無料のソフトドリンク（お酒なし）、😎 サングラス
+- Changed: 2D is now the default (3D could flicker on older phones)<br>
+  いつもの表示を 2D に（古いスマホでのチラつき対策）
+- Fixed: drink menu that wouldn't close, bet circles cut off by the rail, a floating bar in 3D<br>
+  ドリンクのメニューが閉じない、ベットの丸が切れる、3D で棒が浮く問題を修正
 
-### 🧰 v1.3.0 — 2026-11-27
-- 📅 Added tool #8: **Days v1.0.0** (`tools/days/`) — anniversaries & countdowns
-  - 6 tabs: ⏳ Countdown · 💞 Anniversary · 🐾 Our pet · 🌈 Memorial days · 🔢 Days between · 🎌 Era, age & zodiac
-  - ⏳ Countdown shows hours and minutes when you add a time
-  - 💞 Anniversary: day count, milestones (100 / 500 / 1,000 days…), yearly anniversaries, 8 name buttons, "⏳ Coming soon" within 14 days
-  - 🐾 Our pet: gotcha day or birthday, 9 kinds of animals, age in human years for cats and dogs (rough guide)
-  - 🌈 Memorial days: a calm, non-celebratory design; monthly days fall on the last day of shorter months
-  - 🔢 Days between: weekdays count, option to include the first day
-  - 🎌 Japanese era (元年 for the first year), age and zodiac
-  - 📅 .ics export with yearly / monthly repeats; cards saved on this device only; #countdown etc. opens a tab directly; remembers the last tab
-- Menu: Days card and a news line added; page title now includes 記念日; description now mentions Days
+### v1.0.1 — 2026-11-24
+- 🪙 New: 10-Yen Game v3 "Grand Reopening" — 4 new machines (Mountain Pass, Steam Train, Circus, Home Run) for 8 in total<br>
+  10円ゲーム v3「新装開店」：新台 4 台（山越え・汽車ポッポ・サーカス・ホームラン）で全 8 台
+- 🪙 New: spring launcher on the new machines (drag down, hold the button, or hold Space) and silver levers with a metallic clank<br>
+  新台はバネで打ち上げ（下へドラッグ／ボタンの長押し／スペースキーの長押し）、銀色のレバー
+- 🪙 New: "NEW" badge on new machines and number keys 1–8 to pick a machine<br>
+  新台に NEW の印、数字キー 1〜8 で台を選べる
+- 🏆 New: ⚽ full League tab in Teams & Tournament — single or home & away, two tie-break orders, 🥇🥈🥉 podium, CSV export, playoffs for the top teams<br>
+  ⚽ リーグ戦タブ：1回ずつ／ホーム＆アウェー、同じ勝点の決め方2通り、表彰台、CSV、上位でプレーオフ
+- 🏆 New: send the top of a single round-robin group straight into a seeded bracket (4 / 8 teams, byes for 3 / 5 / 6), with a preview of the pairings<br>
+  総当たりの上位をシード順でトーナメントへ（押す前に組み合わせを表示）
+- 🏆 New: 🔰 quick guide tab — five "if you want this, use that tab" shortcuts<br>
+  🔰 使い方タブ：「こんなときは、このタブ」を5つ
+- New: tap "MeridiPlay v1.0.1" at the bottom of the top page to see what changed and each game's version<br>
+  トップの下の「MeridiPlay v1.0.1」を押すと、変わったことと各ゲームの版が見られる
+- Changed: page titles for the top page, 10-Yen Game and Teams & Tournament now read "MeridiPlay — Japanese | English" (other games to follow)<br>
+  トップ・10円ゲーム・トーナメントのページ名を「MeridiPlay — 日本語 | English」に（ほかのゲームはこれから）
+- Changed: version numbers removed from the 10-Yen Game and Tournament headers (game versions are listed on the top page)<br>
+  10円ゲームとトーナメントの見出しから版番号を外した（版はトップで）
+- Changed: "NEW" badges on the top page only for the two updated games<br>
+  トップの NEW の印を、今回新しくなった2つだけに
+- Fixed: scrolling over the 10-Yen machine on a phone no longer drops a coin by accident<br>
+  スマホで10円ゲームの台の上をスクロールすると、10円が入ってしまっていた
+- Fixed: a slow 10-yen coin could stop just before a losing hole instead of falling in<br>
+  弱く転がった10円玉が、はずれ穴の手前で止まって落ちなかった
 
-### 🧰 v1.2.0 — 2026-11-24
-- 📇 Added tool #7: **Punch v1.0.0** (`tools/punch/`) — timecard & wage calculator
-  - 🗓 Log shifts on a calendar: 🕐 start / end / break or ⏱ total hours (incl. night), overnight shifts
-  - ⭐ Up to 8 saved shift presets; select many days at once (Ctrl / Shift / ☑ button), skip weekends
-  - 📅 Planned shifts → ✅ one tap to confirm when you finish work
-  - 🏢 Up to 8 workplaces, each with its own name, wage and colour
-  - 💱 32 currencies; 🇯🇵 JPY 900–3,000 in 50-yen steps or your own amount
-  - 🇯🇵 JP mode: Japan's legal minimum premiums (night 22:00–05:00 25%, overtime over 8h/day 25%, over 60h/month 50%, legal holiday 35%) / ✏️ Custom mode: your own rules
-  - 📈 "If I keep working like this" (1 / 3 / 6 / 12 months) and ⚖️ compare with a new job offer
-  - 🔰 Sample month, ⬇ CSV (no garbled text in Excel), Japanese / English, light / dark
-  - Gross amounts only (before tax, insurance and allowances)
-- Fixed: the news panel heading and the bottom version label still said v1.0.0
-- Changed: page description now mentions Punch
+### v1.0.0 — 2026-11-11
+- First release with 18 games / 18 本で初回リリース
 
-### 🧰 v1.1.0 — 2026-11-17
-- 💸 Added tool #6: **Split Bill & Tip v1.0.0** (`tools/split/`)
-  - ⚡ Quick split: amount ÷ people, with an option to skip the organizer
-  - 💡 Tipping guide for 13 countries/regions (US, Canada, Mexico, UK, France, Germany, Italy, Spain, Australia, South Korea, China, Japan, custom) — researched
-  - 🧾 Per-expense "paid by", "split between" and tip %
-  - 🔢 Who owes whom in the fewest payments (proven minimum up to 18 people)
-  - 🪙 Round up to 10 / 100 / 500 / 1,000, with the extra amount shown
-  - ✅ Tick off who has paid, with paid / remaining totals; stale ticks clear automatically when the settlement changes
-  - 📂 Fold / unfold the payment list
-  - 🔗 Share link (no server), 📋 copy result, 🖨 print
-  - 📱 Layout adapts to phones, tablets and PCs
-  - 💱 19 currencies to choose from
-- Menu: Split card added at the top; search now finds 割り勘・精算・幹事・忘年会・飲み会・コート代・集金
-- Menu: page title and description now include 割り勘 (split bill)
+## Support
+☕ **https://buymeacoffee.com/meridius**
 
-### 🧰 v1.0.0 — 2026-11-16
-- Toolbox opened with 5 tools and a menu with search
-- ⏱ Timer & Scoreboard: 6 looks, countdown, lap stopwatch (fastest lap in purple), intervals with presets (Tabata, HIIT, boxing, EMOM), 2-team scoreboard, keyboard controls, fullscreen, no flashing
-- ✂️ Text Cleaner: 3 one-click cleaners (address, code, PDF), 20 step-by-step tools, regex replace, invisible-character view (emoji joiners kept), accents removal & Unicode normalization, character counter, guide
-- 🎲 TRPG Dice: full dice notation, 8 dice shapes, 3D rolling d6 (switchable), probability chart, Call of Cthulhu 7e with bonus/penalty dice, D&D advantage / disadvantage / DC, ability scores, macros, history, `nyan` cat dice
-- 🔳 QR Code Maker: 7 types (URL, text, Wi-Fi, contact, email, phone, SMS), colours, rounded dots, 9 center marks incl. 🐾 (auto error correction H), PNG 512–2048 & SVG, copy, print, contrast warnings
-- 📍 Photo Location Remover: shows GPS / date / camera / owner / serials in JPEGs, removes them without re-compressing (orientation kept optional), redraws PNG & WebP, batch, re-checks after cleaning
-- 🌐 Japanese / English (auto by browser), 🌙 Dark / ☀️ Normal, v1.0.0 info panel on every tool
+## Other tools by Meridi Brand
+- 📅 [MeridiMeet](https://meridibrand.com/meet/) — schedule polls across time zones, add the best time to your calendar
+- 🐾 [MeridiLingo](https://meridibrand.com/lingo/) — 900+ real-world English expressions & AI prompts
+- 💻 [MeridiSync](https://meridibrand.com/sync/) — text snippet expander for Windows
+- 🌌 [MeridiStars](https://meridibrand.com/stars/) — planetarium with deep-sky objects, a journey to the black hole & the Big Bang to today
+- ☁️ [MeridiSkies](https://meridibrand.com/skies/) — sky & weather explorer
+- 🪨 [MeridiGround](https://meridibrand.com/ground/) — from the sky to Earth's core
+- 🌊 [MeridiDepths](https://meridibrand.com/depths/) — deep-sea explorer with live ocean currents
+- 🧮 [MeridiConvert](https://meridibrand.com/convert/) — unit converter & handy calculators
+- 🧰 [Meridi Tools](https://meridibrand.com/tools/) — ad-free toolbox: timer & scoreboard, text cleaner, TRPG dice, QR codes, photo location remover, bill splitter, timecard & wage calculator, anniversaries & countdowns
+- 🏠 [meridibrand.com](https://meridibrand.com/)
 
 ## License
 MIT © 2026 Meridi Brand
