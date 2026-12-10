@@ -3,6 +3,9 @@
 **18 free browser games — no ads, no sign-up.**
 広告なし・登録なしで遊べる、18 種類の無料ブラウザゲーム集です。
 
+Each game was built from real-life experience, together with AI, through a lot of trial and error.
+どのゲームも、自分の実体験をもとに、AI と一緒に試行錯誤しながら作りました。
+
 ▶ **Play now → https://meridibrand.com/play/**
 
 > No Ads. No Subscriptions. Just Play.
@@ -20,10 +23,12 @@
 
 ## Features / 特長
 - 🌐 日本語 / English
-- 🌙 Matrix Green dark theme ・ ☀️ Normal theme
+- 🌙 Dark theme (black × neon green) ・ ☀️ Normal theme
 - 🏆 Teams, group stages, full leagues and brackets — just type the names
   チーム分け・予選リーグ・リーグ戦・トーナメント表まで、名前を入れるだけ
 - 🎓 Strategy trainers and built-in guides (Casino 21, Video Poker, Baccarat, Sic Bo, Shut the Box)
+- 🃏 Casino 21: up to 7 seats with AI players, 🏆 tournament mode, table limits, payout table, 6 / 8 decks or hand-held peek tables, landscape & fullscreen
+  カジノ21：AI と最大7席、🏆 大会モード、テーブルリミット、配当表、6／8デッキと手で配るテーブル（ピーク）、横向き・全画面
 - ⌨️ Keyboard play supported
 - 📦 Each game is a single HTML file
 
@@ -36,6 +41,31 @@
   ゲーム内のチップやメダルは遊び用で、本物のお金とは関係ありません。
 
 ## Changelog
+### 🃏 Casino 21 v8.3 — 2026-12-10
+Big table update (v7 → v8.3). / カジノ21 の大きな更新（v7 → v8.3）
+- 🎰 New: shuffle machine scene, cards sliding out of the shoe, discard holder, chip rack, 💝 TIP, 🎥 3D tilted table
+  シャッフル機の場面、シューから出るカード、捨て札ケース、チップラック、💝 TIP、🎥 3D
+- 🟩 Changed: deep green felt with cloth texture and table light, red leather cushion, wooden rail, gold arc lettering, crimson INSURANCE band
+  深い緑のフェルトと布目・照明、赤い革のクッション、木のふち、金色の弧の文字、赤い INSURANCE の帯
+- 🂠 New: our own card-back pattern in red or blue (🐾 in the middle); smoother dealing with shadow and felt sound; quiet chip sounds while you wait
+  オリジナルのカードの裏（赤／青）、ヌルヌルした配り方と音、待っている間のチップの音
+- 🪑 Changed: real table shape and up to 7 seats (AI 🕶 Rex and 🐈 Mike added); a lamp shows whose turn it is
+  本物と同じ形のテーブルと7席（AI に Rex と Mike を追加）、番の席のランプ
+- 🏆 New: tournament mode — 1,000 chips each, 20 hands, leaderboard, elimination, awards
+  大会モード：全員1,000チップ・20ハンド・順位表・脱落・表彰
+- 💰 New: table-limit placard (Normal / Low / High limit); 📋 payout table with explanations
+  テーブルリミットの札（ふつう／低め／ハイリミット）、📋 配当表と説明
+- 🃏 New: 6 / 8 decks, 🤏 1–2 deck hand-held tables with card peeking, 3:2 / 6:5 switch
+  6／8デッキ、🤏 手で配るテーブルとピーク、3:2／6:5 の切り替え
+- ⛶ New: fullscreen + landscape lock where the device allows; table and buttons fit one screen in landscape
+  全画面・横向き固定（対応する端末）、横向きで1画面に収まる
+- 🥤 New: cup holder with free soft drinks (no alcohol) and 😎 sunglasses — just for fun
+  カップホルダーと無料のソフトドリンク（お酒なし）、😎 サングラス
+- Changed: 2D is now the default (3D could flicker on older phones)
+  いつもの表示を 2D に（古いスマホでのチラつき対策）
+- Fixed: drink menu that wouldn't close, bet circles cut off by the rail, a floating bar in 3D
+  ドリンクのメニューが閉じない、ベットの丸が切れる、3D で棒が浮く問題を修正
+
 ### v1.0.1 — 2026-11-24
 - 🪙 New: 10-Yen Game v3 "Grand Reopening" — 4 new machines (Mountain Pass, Steam Train, Circus, Home Run) for 8 in total
   10円ゲーム v3「新装開店」：新台 4 台（山越え・汽車ポッポ・サーカス・ホームラン）で全 8 台
@@ -70,13 +100,14 @@
 
 ## Other tools by Meridi Brand
 - 📅 [MeridiMeet](https://meridibrand.com/meet/) — schedule polls across time zones, add the best time to your calendar
-- 🐾 [MeridiLingo](https://meridibrand.com/lingo/) — 760+ real-world English expressions & AI prompts
-- 💻 [MeridiSync](https://meridistore.booth.pm/items/8790105) — text snippet expander for Windows
-- 🌌 [MeridiStars](https://meridibrand.com/stars/) — planetarium with deep-sky objects and a journey to the black hole
+- 🐾 [MeridiLingo](https://meridibrand.com/lingo/) — 900+ real-world English expressions & AI prompts
+- 💻 [MeridiSync](https://meridibrand.com/sync/) — text snippet expander for Windows
+- 🌌 [MeridiStars](https://meridibrand.com/stars/) — planetarium with deep-sky objects, a journey to the black hole & the Big Bang to today
+- ☁️ [MeridiSkies](https://meridibrand.com/skies/) — sky & weather explorer
 - 🪨 [MeridiGround](https://meridibrand.com/ground/) — from the sky to Earth's core
-- 🌊 [MeridiDepths](https://meridibrand.com/depths/) — deep-sea explorer
+- 🌊 [MeridiDepths](https://meridibrand.com/depths/) — deep-sea explorer with live ocean currents
 - 🧮 [MeridiConvert](https://meridibrand.com/convert/) — unit converter & handy calculators
-- 🧰 [Meridi Tools](https://meridibrand.com/tools/) — ad-free toolbox: timer & scoreboard, text cleaner, TRPG dice, QR codes, photo location remover, bill splitter, timecard & wage calculator
+- 🧰 [Meridi Tools](https://meridibrand.com/tools/) — ad-free toolbox: timer & scoreboard, text cleaner, TRPG dice, QR codes, photo location remover, bill splitter, timecard & wage calculator, anniversaries & countdowns
 - 🏠 [meridibrand.com](https://meridibrand.com/)
 
 ## License
