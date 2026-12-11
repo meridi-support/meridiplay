@@ -27,8 +27,8 @@ Each game was built from real-life experience, together with AI, through a lot o
 - 🏆 Teams, group stages, full leagues and brackets — just type the names<br>
   チーム分け・予選リーグ・リーグ戦・トーナメント表まで、名前を入れるだけ
 - 🎓 Strategy trainers and built-in guides (Casino 21, Video Poker, Baccarat, Sic Bo, Shut the Box)
-- 🃏 Casino 21: up to 7 seats with AI players, 🏆 tournament mode, table limits, payout table, 6 / 8 decks or hand-held peek tables, landscape & fullscreen<br>
-  カジノ21：AI と最大7席、🏆 大会モード、テーブルリミット、配当表、6／8デッキと手で配るテーブル（ピーク）、横向き・全画面
+- 🃏 Casino 21: up to 7 seats with AI players, 🏆 tournament mode, table limits, payout table, 6 / 8 decks or hand-held peek tables, landscape & fullscreen, 🔍 zoom for phones<br>
+  カジノ21：AI と最大7席、🏆 大会モード、テーブルリミット、配当表、6／8デッキと手で配るテーブル（ピーク）、横向き・全画面、🔍 スマホ用の拡大
 - ⌨️ Keyboard play supported
 - 📦 Each game is a single HTML file
 
@@ -41,6 +41,30 @@ Each game was built from real-life experience, together with AI, through a lot o
   ゲーム内のチップやメダルは遊び用で、本物のお金とは関係ありません。
 
 ## Changelog
+### 🃏 Casino 21 v8.4 — 2026-12-11
+Easier on phones, sharper tournaments. / スマホで遊びやすく、大会をもっと熱く
+- 🔍 New: zoom buttons at the bottom right (－ / 1× / ＋), 1× to 2.5×; drag to look around while zoomed; your zoom is remembered<br>
+  右下に拡大ボタン（－／1×／＋）。1〜2.5倍、拡大中は指でなぞって動かせる。大きさを覚えておく
+- 🙋 New: "my seat" button — brings your seat to the middle of the screen<br>
+  🙋 ボタンで自分の席を画面のまん中へ
+- ⛶ New: a big fullscreen button next to the zoom buttons, so you can turn sideways with one tap in portrait<br>
+  拡大ボタンの横に大きな ⛶。縦向きのままでも1回で全画面・横向きに
+- 📱 Changed: in landscape, the top buttons move to the empty space on the right, larger (48px+, bigger text) and in 2–3 columns<br>
+  横向きでは、上の小さなボタンを右の余白に大きく並べる（48px 以上・2〜3列）
+- 🏆 Changed: in landscape, the tournament leaderboard moves to the empty space on the left — all 7 players in one list, no scrolling; text size adjusts so names and chips always fit<br>
+  横向きでは、大会の順位表を左の余白へ。7人を1画面で、名前とチップ数が切れないように文字の大きさを合わせる
+- 🏆 New: "hands left" always shown in the leaderboard header (red for the last 3)<br>
+  順位表の見出しに「残り ○」をいつも表示（最後の3ハンドは赤）
+- 🏆 New: ▲ / ▼ shows who moved up or down after each hand, and "behind 1st by ○○" for you<br>
+  ハンドごとに順位の ▲／▼、自分には「1位まで あと ○○」
+- 🏆 New: the leaderboard folds into a slim bar during a hand and opens between hands; tap to open or fold anytime<br>
+  ハンド中は細い帯にたたみ、ハンドの合間に広がる。押せばいつでも開け閉め
+- Fixed: messages were hidden behind the zoom buttons on phones — they now appear just above them<br>
+  スマホでメッセージが右下のボタンに隠れていた問題（ボタンのすぐ上に出すように）
+- Fixed: on desktop and in portrait, the leaderboard covered the shoe and the table-limit placard<br>
+  パソコンと縦向きで、順位表がシューとテーブルリミットの札にかかっていた問題
+
+
 ### 🃏 Casino 21 v8.3 — 2026-12-10
 Big table update (v7 → v8.3). / カジノ21 の大きな更新（v7 → v8.3）
 - 🎰 New: shuffle machine scene, cards sliding out of the shoe, discard holder, chip rack, 💝 TIP, 🎥 3D tilted table<br>
