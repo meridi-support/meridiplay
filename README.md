@@ -29,6 +29,8 @@ Each game was built from real-life experience, together with AI, through a lot o
 - 🎓 Strategy trainers and built-in guides (Casino 21, Video Poker, Baccarat, Sic Bo, Shut the Box)
 - 🃏 Casino 21: up to 7 seats with AI players, 🏆 tournament mode, table limits, payout table, 6 / 8 decks or hand-held peek tables, landscape & fullscreen, 🔍 zoom for phones<br>
   カジノ21：AI と最大7席、🏆 大会モード、テーブルリミット、配当表、6／8デッキと手で配るテーブル（ピーク）、横向き・全画面、🔍 スマホ用の拡大
+- 🃏 Baccarat: the same table as Casino 21, up to 6 AI players, 🏆 tournament mode, table limits, roads on the side in landscape, zoom & fullscreen<br>
+  バカラ：カジノ21 と同じテーブル、AI 最大6人、🏆 大会モード、テーブルリミット、横向きで横に罫線、拡大・全画面
 - ⌨️ Keyboard play supported
 - 📦 Each game is a single HTML file
 
@@ -41,6 +43,33 @@ Each game was built from real-life experience, together with AI, through a lot o
   ゲーム内のチップやメダルは遊び用で、本物のお金とは関係ありません。
 
 ## Changelog
+### 🃏 Baccarat v1.1 — 2026-12-17
+Same table as Casino 21, easier on phones, more company. / カジノ21 と同じテーブルに。スマホで遊びやすく、にぎやかに
+- 🔍 New: zoom buttons at the bottom right (－ / 1× / ＋ / 🙋 / ⛶), 1× to 2.5×; your zoom is remembered<br>
+  右下に拡大ボタン（－／1×／＋／🙋／⛶）。1〜2.5倍、大きさを覚えておく
+- ⛶ New: fullscreen + landscape lock where the device allows; the whole table fits one screen in landscape<br>
+  全画面・横向き固定（対応する端末）。横向きでテーブル全体が1画面に収まる
+- 📱 Changed: in landscape, the top buttons move to the right side (larger, 48px+) and the roads move to the left side<br>
+  横向きでは、上のボタンを右の余白に大きく、罫線（大路・珠盤路）を左の余白に
+- ⚙️ New: settings and stats open with the ⚙️ button in landscape<br>
+  横向きでは、設定と成績は ⚙️ で開く
+- 🟩 Changed: deep green felt with cloth texture and table light, wooden rail, red leather cushion with stitching — the same table as Casino 21<br>
+  深い緑のフェルトと布目・照明、木のふち、赤い革のクッションと縫い目（カジノ21 と同じテーブル）
+- 🎴 New: a real-looking shoe; the card stack and meter go down as cards are dealt<br>
+  本物らしいシュー。配るほど中のカードとメーターが減っていく
+- 🂠 New: our own card-back pattern in red or blue (🐾 in the middle); cards fly from the shoe, overshoot a little and settle<br>
+  オリジナルのカードの裏（赤／青・真ん中に 🐾）。シューから飛んできて、少し行きすぎて止まる配り方
+- 🪑 New: up to 6 AI players (Luna, Ken, Mia, Rex, Taro, Mike), each with their own betting style; you can see where everyone bets<br>
+  AI の人たち最大6人（Luna・Ken・Mia・Rex・Taro・Mike）。性格ごとに賭け方が違い、誰がどこに賭けたか見える
+- 🏆 New: tournament mode — 7 players, 1,000 chips each, 20 hands, leaderboard with hands left, ▲▼ and the gap to 1st, elimination, awards<br>
+  大会モード：7人・全員1,000チップ・20ハンド、順位表（残り・▲▼・1位との差）、脱落、表彰
+- 💰 New: table-limit placard (Normal / Low / High limit) with a separate cap for Tie and Pairs; AI players follow the limits<br>
+  テーブルリミットの札（ふつう／低め／ハイリミット）、タイとペアは別の上限。AI の人たちも守る
+- 🥤 New: free soft drinks at your seat (no alcohol) and 😎 sunglasses — just for fun<br>
+  自分の席に無料のソフトドリンク（お酒なし）、😎 サングラス
+- No change: rules, payouts, roads and the squeeze stay the same<br>
+  ルール・配当・罫線・絞りは変わらない
+
 ### 🃏 Casino 21 v8.4 — 2026-12-11
 Easier on phones, sharper tournaments. / スマホで遊びやすく、大会をもっと熱く
 - 🔍 New: zoom buttons at the bottom right (－ / 1× / ＋), 1× to 2.5×; drag to look around while zoomed; your zoom is remembered<br>
@@ -63,7 +92,6 @@ Easier on phones, sharper tournaments. / スマホで遊びやすく、大会を
   スマホでメッセージが右下のボタンに隠れていた問題（ボタンのすぐ上に出すように）
 - Fixed: on desktop and in portrait, the leaderboard covered the shoe and the table-limit placard<br>
   パソコンと縦向きで、順位表がシューとテーブルリミットの札にかかっていた問題
-
 
 ### 🃏 Casino 21 v8.3 — 2026-12-10
 Big table update (v7 → v8.3). / カジノ21 の大きな更新（v7 → v8.3）
