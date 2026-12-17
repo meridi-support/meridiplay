@@ -35,6 +35,8 @@ Each game was built from real-life experience, together with AI, through a lot o
   丁半：昔の手彫りのサイコロがヌルヌル転がる、障子・行灯・夜の音、勝ち続けると元締めがのぞく
 - 🎲 Sic Bo: translucent casino dice in five colors, zoom & fullscreen, roll history on the side in landscape<br>
   シックボー：5色から選べる透けるカジノのサイコロ、拡大・全画面、横向きで横に出目の記録
+- 🃏 High & Low: zoom & fullscreen, larger buttons on the side in landscape<br>
+  ハイ＆ロー：拡大・全画面、横向きで横に大きなボタン
 - ⌨️ Keyboard play supported
 - 📦 Each game is a single HTML file
 
@@ -47,6 +49,21 @@ Each game was built from real-life experience, together with AI, through a lot o
   ゲーム内のチップやメダルは遊び用で、本物のお金とは関係ありません。
 
 ## Changelog
+### 🃏 High & Low v1.1 — 2026-12-17
+Easier on phones. / スマホで遊びやすく
+- 🔍 New: zoom buttons at the bottom right (－ / 1× / ＋ / 🙋 / ⛶), 1× to 2.5×; 🙋 brings the two cards (VS) to the middle; your zoom is remembered<br>
+  右下に拡大ボタン（－／1×／＋／🙋／⛶）。1〜2.5倍、🙋 で2枚のカード（VS）をまん中へ。大きさを覚えておく
+- ⛶ New: fullscreen + landscape lock where the device allows; the table and buttons fit one screen in landscape<br>
+  全画面・横向き固定（対応する端末）。横向きでテーブルとボタンが1画面に収まる
+- 📱 Changed: in landscape, the top buttons move to the right side, larger (48px+), with labels on one line<br>
+  横向きでは、上のボタンを右の余白に大きく（48px 以上・文字は1行）
+- Changed: on tablets in landscape, the table fits above the zoom buttons so they don't cover HIGH / LOW<br>
+  タブレットの横向きでは、拡大ボタンが HIGH／LOW に重ならないようにテーブルを収める
+- Fixed: "Odds ON" wrapped onto two or three lines in landscape; "52 cards left" under the deck wrapped onto two lines<br>
+  横向きで「確率表示 ON」が2〜3行に折り返していた問題、山札の「残り 52 枚」が2行になっていた問題
+- No change: rules, payouts and card animations stay the same<br>
+  ルール・配当・カードの動きは変わらない
+
 ### 🎲 Sic Bo v1.1 — 2026-12-17
 Modern casino dice, easier on phones. / 今どきのカジノのサイコロに。スマホで遊びやすく
 - 🎲 Changed: translucent casino-style dice — like candy, bright in the middle and deeper at the edges, with rounded corners, white pips and a glossy shine<br>
