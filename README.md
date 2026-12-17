@@ -31,6 +31,8 @@ Each game was built from real-life experience, together with AI, through a lot o
   カジノ21：AI と最大7席、🏆 大会モード、テーブルリミット、配当表、6／8デッキと手で配るテーブル（ピーク）、横向き・全画面、🔍 スマホ用の拡大
 - 🃏 Baccarat: the same table as Casino 21, up to 6 AI players, 🏆 tournament mode, table limits, roads on the side in landscape, zoom & fullscreen<br>
   バカラ：カジノ21 と同じテーブル、AI 最大6人、🏆 大会モード、テーブルリミット、横向きで横に罫線、拡大・全画面
+- 🎲 Cho-Han: old hand-carved dice that bounce and settle smoothly, shoji, andon lamp, night sounds — and a boss who peeks when you keep winning<br>
+  丁半：昔の手彫りのサイコロがヌルヌル転がる、障子・行灯・夜の音、勝ち続けると元締めがのぞく
 - ⌨️ Keyboard play supported
 - 📦 Each game is a single HTML file
 
@@ -43,6 +45,27 @@ Each game was built from real-life experience, together with AI, through a lot o
   ゲーム内のチップやメダルは遊び用で、本物のお金とは関係ありません。
 
 ## Changelog
+### 🎲 Cho-Han v1.1 — 2026-12-17
+Old-style dice and a gambling-hall night. / 昔の賭場のサイコロと、夜の賭場の雰囲気
+- 🎲 Changed: the dice now look like old hand-carved bone dice — warm off-white, faint grain and wear, small deep pips, a dull vermilion 1, softly rounded corners<br>
+  サイコロを昔の手彫りの骨のサイコロに：生成り色、うっすら骨のすじとくすみ、小さく深い目、くすんだ朱色の 1、やわらかく丸い角
+- 🎲 New: smooth rolling — the dice are tossed, bounce five times (lower each time, with a click), wobble a little and settle<br>
+  ヌルヌルした転がり方：投げる → 5回はねる（だんだん低く・コッと音）→ 少しゆれて止まる
+- 🎲 New: the dice nudge slightly when the cup is lifted<br>
+  壺を開けると、中のサイコロがほんの少しゆれる
+- 🟫 Changed: the white cloth mat has a fine weave, soft light from above and a stitched inner line<br>
+  白い盆ござに細かい布目、上からのやわらかい光、縫い目の内側の線
+- 🏯 New: shoji screens with a slowly swaying lamp glow, a paper andon lamp, and a kiseru pipe with drifting smoke<br>
+  障子とゆっくりゆれる明かり、行灯、キセルとうっすら上がる煙
+- 🪵 New: wooden clappers ("kan, kan") on "Shōbu!", and a bamboo knock when the cup is set down<br>
+  「勝負！」で拍子木（カン、カン）、壺を伏せると竹の「トン」
+- 🌙 New: night sounds — distant insects and a breeze (🌙 button, on by default, follows 🔊)<br>
+  夜の音：遠くの虫の声と風（🌙 ボタン、はじめは ON、🔊 が OFF なら鳴らない）
+- 👀 New: win three in a row and the boss may peek through the shoji; five or more and he always does (Gambling hall mode only)<br>
+  3連勝すると元締めが障子のすき間からのぞくことがある。5連勝以上はかならず（🎴 賭場のときだけ）
+- No change: rules, payouts, house cut and records stay the same<br>
+  ルール・配当・寺銭・記録は変わらない
+
 ### 🎎 Super Daruma Drop v1.0.0 — 2026-12-17
 - New game in 🍬 Retro Candy Shop: charge, then clack! Knock out blocks with a mallet.<br>
   🍬 駄菓子屋レトロに新しいゲーム：ためて、スコーン！ 木槌で段を抜いていく遊びです。
