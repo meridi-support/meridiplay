@@ -33,6 +33,8 @@ Each game was built from real-life experience, together with AI, through a lot o
   バカラ：カジノ21 と同じテーブル、AI 最大6人、🏆 大会モード、テーブルリミット、横向きで横に罫線、拡大・全画面
 - 🎲 Cho-Han: old hand-carved dice that bounce and settle smoothly, shoji, andon lamp, night sounds — and a boss who peeks when you keep winning<br>
   丁半：昔の手彫りのサイコロがヌルヌル転がる、障子・行灯・夜の音、勝ち続けると元締めがのぞく
+- 🎲 Sic Bo: translucent casino dice in five colors, zoom & fullscreen, roll history on the side in landscape<br>
+  シックボー：5色から選べる透けるカジノのサイコロ、拡大・全画面、横向きで横に出目の記録
 - ⌨️ Keyboard play supported
 - 📦 Each game is a single HTML file
 
@@ -45,6 +47,23 @@ Each game was built from real-life experience, together with AI, through a lot o
   ゲーム内のチップやメダルは遊び用で、本物のお金とは関係ありません。
 
 ## Changelog
+### 🎲 Sic Bo v1.1 — 2026-12-17
+Modern casino dice, easier on phones. / 今どきのカジノのサイコロに。スマホで遊びやすく
+- 🎲 Changed: translucent casino-style dice — like candy, bright in the middle and deeper at the edges, with rounded corners, white pips and a glossy shine<br>
+  透けるカジノのサイコロに：あめ玉のように、まん中が明るくふちが濃い。角は丸く、目は白、つるっとしたツヤ
+- 🎲 New: 🎲 button to pick the dice color — red, blue, green, yellow or purple (remembered)<br>
+  🎲 ボタンでサイコロの色を選べる：赤・青・緑・黄・紫（選んだ色を覚えておく）
+- 🎲 Changed: the shadow under each die glows faintly in its color, as light passes through<br>
+  サイコロの影に、光が通ったようにうっすら色がにじむ
+- 🔍 New: zoom buttons at the bottom right (－ / 1× / ＋ / 🙋 / ⛶), 1× to 2.5×; 🙋 brings the betting layout to the middle<br>
+  右下に拡大ボタン（－／1×／＋／🙋／⛶）。1〜2.5倍、🙋 で賭ける表をまん中へ
+- ⛶ New: fullscreen + landscape lock where the device allows; the dome, betting layout and buttons fit one screen in landscape<br>
+  全画面・横向き固定（対応する端末）。横向きでドーム・賭ける表・ボタンが1画面に収まる
+- 📱 Changed: in landscape, the top buttons move to the right side (larger, 48px+) and the roll history moves to the left side; settings and stats open with ⚙️<br>
+  横向きでは、上のボタンを右の余白に大きく、出目の記録を左の余白に。設定と成績は ⚙️ で開く
+- No change: rules, payouts and how the dice tumble in the dome stay the same<br>
+  ルール・配当・ドームの中での転がり方は変わらない
+
 ### 🎲 Cho-Han v1.1 — 2026-12-17
 Old-style dice and a gambling-hall night. / 昔の賭場のサイコロと、夜の賭場の雰囲気
 - 🎲 Changed: the dice now look like old hand-carved bone dice — warm off-white, faint grain and wear, small deep pips, a dull vermilion 1, softly rounded corners<br>
