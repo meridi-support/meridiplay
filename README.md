@@ -1,7 +1,7 @@
 # 🎮 MeridiPlay
 
-**18 free browser games — no ads, no sign-up.**<br>
-広告なし・登録なしで遊べる、18 種類の無料ブラウザゲーム集です。
+**19 free browser games — no ads, no sign-up.**<br>
+広告なし・登録なしで遊べる、19 種類の無料ブラウザゲーム集です。
 
 Each game was built from real-life experience, together with AI, through a lot of trial and error.<br>
 どのゲームも、自分の実体験をもとに、AI と一緒に試行錯誤しながら作りました。
@@ -43,6 +43,18 @@ Each game was built from real-life experience, together with AI, through a lot o
   ゲーム内のチップやメダルは遊び用で、本物のお金とは関係ありません。
 
 ## Changelog
+### 🎎 Super Daruma Drop v1.0.0 — 2026-12-17
+- New game in 🍬 Retro Candy Shop: charge, then clack! Knock out blocks with a mallet.<br>
+  🍬 駄菓子屋レトロに新しいゲーム：ためて、スコーン！ 木槌で段を抜いていく遊びです。
+- 🗼 Endless · ⏱ Time Attack (10) · 🐈 Jump mode (Normal / Fast / Feint).<br>
+  🗼 エンドレス・⏱ タイムアタック（10段）・🐈 ジャンプ（ふつう・高速・フェイント）。
+- ⭐ Gold · 🪨 Heavy · 🧊 Slippery · 🗿 Ultra-heavy · 🪶 Feather blocks, and ⚠️ wobbly starts.<br>
+  ⭐ 金・🪨 重い・🧊 すべる・🗿 極重・🪶 極軽の段と、⚠️ ぐらぐらスタート。
+- A cat watches beside the tower. 🐾 Something might be hidden…<br>
+  塔の横で猫が見ています。🐾 なにか隠れているかも…
+- Sounds made in the browser. Records stay on your device. 19 games in total.<br>
+  音はブラウザの中で作っています。記録は端末の中だけ。ゲームは全部で19種類になりました。
+
 ### 🃏 Baccarat v1.1 — 2026-12-17
 Same table as Casino 21, easier on phones, more company. / カジノ21 と同じテーブルに。スマホで遊びやすく、にぎやかに
 - 🔍 New: zoom buttons at the bottom right (－ / 1× / ＋ / 🙋 / ⛶), 1× to 2.5×; your zoom is remembered<br>
