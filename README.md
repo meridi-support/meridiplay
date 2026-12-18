@@ -43,6 +43,8 @@ Each game was built from real-life experience, together with AI, through a lot o
   コイントス：つかめる本当っぽいコイン、3色、拡大・全画面
 - 🔮 Fortune: Mahjong Oracle and Cat Tarot with zoom & fullscreen, buttons kept clear in landscape<br>
   占い：麻雀牌占いと猫タロットに拡大・全画面、横向きでもボタンが重ならない
+- 🎡 Roulette Wheel: wheel on the left and items on the right in landscape, big fullscreen button<br>
+  ルーレット：横向きで左にホイール・右に一覧、大きな全画面ボタン
 - ⌨️ Keyboard play supported
 - 📦 Each game is a single HTML file
 
@@ -55,6 +57,21 @@ Each game was built from real-life experience, together with AI, through a lot o
   ゲーム内のチップやメダルは遊び用で、本物のお金とは関係ありません。
 
 ## Changelog
+### 🎡 Roulette Wheel v4.1 — 2026-12-18
+Easier on phones and tablets. / スマホとタブレットで見やすく
+- 📱 New: in landscape (phones and small tablets), the wheel sits on the left and the item list on the right; the wheel size follows the screen height so the wheel, result and SPIN fit one screen<br>
+  横向き（スマホと小さなタブレット）では、左にホイール・右に候補の一覧。ホイールは画面の高さに合わせて、ホイール・結果・SPIN が1画面に収まる
+- ⛶ New: a big fullscreen button at the bottom right (and in the top bar) — handy when everyone watches the draw together<br>
+  右下に大きな全画面ボタン（上の帯にも）。みんなで見るくじ引きに
+- Changed: in landscape the top bar stays on one line<br>
+  横向きでは上の帯を1行に
+- Fixed: the wheel looked slightly off to the right in portrait<br>
+  縦向きでホイールが少し右によって見えていた問題
+- Fixed: the glowing rim at the bottom of the wheel was cut off<br>
+  ホイールの下の光るふちが切れていた問題
+- No change: items, weights, elimination mode, voice and history stay the same<br>
+  候補・当たりやすさ・当たったら消すモード・読み上げ・これまでの結果は変わらない
+
 ### 🃏 Baccarat v1.2 — 2026-12-18
 Small fixes. / 小さな直し
 - Fixed: "SHOE · 8 DECKS" and the cards-left count under the shoe overlapped the BANKER score circle — they now sit to the left of the shoe<br>
