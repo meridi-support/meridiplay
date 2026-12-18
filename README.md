@@ -41,6 +41,8 @@ Each game was built from real-life experience, together with AI, through a lot o
   ビンゴ：ガラガラの中でがらんがらん転がる球、拡大・全画面
 - 🪙 Coin Toss: a real-feeling metal coin you can catch, three colors, zoom & fullscreen<br>
   コイントス：つかめる本当っぽいコイン、3色、拡大・全画面
+- 🔮 Fortune: Mahjong Oracle and Cat Tarot with zoom & fullscreen, buttons kept clear in landscape<br>
+  占い：麻雀牌占いと猫タロットに拡大・全画面、横向きでもボタンが重ならない
 - ⌨️ Keyboard play supported
 - 📦 Each game is a single HTML file
 
@@ -53,6 +55,30 @@ Each game was built from real-life experience, together with AI, through a lot o
   ゲーム内のチップやメダルは遊び用で、本物のお金とは関係ありません。
 
 ## Changelog
+### 🀄 Mahjong Oracle v1.1 — 2026-12-18
+Easier on phones. / スマホで遊びやすく
+- 🔍 New: zoom buttons (－ / 1× / ＋ / 🙋 / ⛶), 1× to 2.5×; 🙋 brings the tile mat to the middle; your zoom is remembered<br>
+  拡大ボタン（－／1×／＋／🙋／⛶）。1〜2.5倍、🙋 で牌の場所をまん中へ。大きさを覚えておく
+- ⛶ New: fullscreen + landscape; in landscape the zoom buttons stand in a column on the right edge so they never cover the buttons or the question box<br>
+  全画面・横向き。横向きでは拡大ボタンを右はしに縦1列で並べ、ボタンや「占いたいこと」の欄に重ならない
+- Changed: in landscape, pop-up notes appear at the top center so they never hide behind the zoom buttons<br>
+  横向きでは、お知らせを上のまん中に出す（拡大ボタンに隠れない）
+- No change: tiles, yaku and readings stay the same<br>
+  牌・役・占いの結果は変わらない
+
+### 🐈 Cat Tarot v1.1 — 2026-12-18
+Easier on phones. / スマホで遊びやすく
+- 🔍 New: zoom buttons (－ / 1× / ＋ / 🙋 / ⛶), 1× to 2.5×; 🙋 brings the card table to the middle; your zoom is remembered<br>
+  拡大ボタン（－／1×／＋／🙋／⛶）。1〜2.5倍、🙋 でカードの場所をまん中へ。大きさを覚えておく
+- ⛶ New: fullscreen + landscape; in landscape the zoom buttons stand in a column on the right edge so they never cover the buttons or the question box<br>
+  全画面・横向き。横向きでは拡大ボタンを右はしに縦1列で並べ、ボタンや「占いたいこと」の欄に重ならない
+- Changed: in landscape, "first time you met this card" and other notes appear at the top center, so the card name is always readable<br>
+  横向きでは「初めて出会ったカード」などのお知らせを上のまん中に。カードの名前が最後まで読める
+- Changed: the green color is now called "✨ Firefly"<br>
+  緑の色の名前を「✨ 蛍火」に
+- No change: the 22 cards, spreads, reversed cards and readings stay the same<br>
+  22枚のカード・並べ方・逆位置・占いの結果は変わらない
+
 ### 🎱 Bingo v3 — 2026-12-18
 Balls that really tumble. / がらんがらん転がる球
 - 🎱 Changed: the cage speeds up slowly and slows down slowly<br>
