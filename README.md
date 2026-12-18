@@ -55,6 +55,17 @@ Each game was built from real-life experience, together with AI, through a lot o
   ゲーム内のチップやメダルは遊び用で、本物のお金とは関係ありません。
 
 ## Changelog
+### 🃏 Baccarat v1.2 — 2026-12-18
+Small fixes. / 小さな直し
+- Fixed: "SHOE · 8 DECKS" and the cards-left count under the shoe overlapped the BANKER score circle — they now sit to the left of the shoe<br>
+  シューの下の「SHOE · 8 DECKS」と残りの枚数が、BANKER の点数の丸に重なっていた問題（シューの左にまとめた）
+- Fixed: your chip count at your seat could differ from "Bankroll" at the bottom — both now show the same number with the same count-up<br>
+  自分の席のチップ数が、下の「手持ち」とずれることがあった問題（同じ数字を同じ動きで出す）
+- Changed: the PLAYER and BANKER boxes sit a little lower so they don't crowd the shoe<br>
+  PLAYER と BANKER の枠を少し下げて、シューに近づきすぎないように
+- No change: rules, payouts, roads, squeeze, AI players and tournament mode stay the same<br>
+  ルール・配当・罫線・絞り・AI の人たち・大会モードは変わらない
+
 ### 🀄 Mahjong Oracle v1.1 — 2026-12-18
 Easier on phones. / スマホで遊びやすく
 - 🔍 New: zoom buttons (－ / 1× / ＋ / 🙋 / ⛶), 1× to 2.5×; 🙋 brings the tile mat to the middle; your zoom is remembered<br>
