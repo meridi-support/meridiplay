@@ -37,6 +37,10 @@ Each game was built from real-life experience, together with AI, through a lot o
   シックボー：5色から選べる透けるカジノのサイコロ、拡大・全画面、横向きで横に出目の記録
 - 🃏 High & Low: zoom & fullscreen, larger buttons on the side in landscape<br>
   ハイ＆ロー：拡大・全画面、横向きで横に大きなボタン
+- 🎱 Bingo: balls that tumble and roll in the cage, zoom & fullscreen<br>
+  ビンゴ：ガラガラの中でがらんがらん転がる球、拡大・全画面
+- 🪙 Coin Toss: a real-feeling metal coin you can catch, three colors, zoom & fullscreen<br>
+  コイントス：つかめる本当っぽいコイン、3色、拡大・全画面
 - ⌨️ Keyboard play supported
 - 📦 Each game is a single HTML file
 
@@ -49,6 +53,44 @@ Each game was built from real-life experience, together with AI, through a lot o
   ゲーム内のチップやメダルは遊び用で、本物のお金とは関係ありません。
 
 ## Changelog
+### 🎱 Bingo v3 — 2026-12-18
+Balls that really tumble. / がらんがらん転がる球
+- 🎱 Changed: the cage speeds up slowly and slows down slowly<br>
+  ガラガラがゆっくり回りはじめて、ゆっくり止まる
+- 🎱 New: balls roll as they rub against the cage and each other; the white label and number turn with the ball<br>
+  球が壁やほかの球とこすれて転がる。白い丸と数字も球といっしょに回る
+- 🎱 New: the drawn ball hops on the chute, rolls down, rocks back and forth a little and settles<br>
+  出てきた球がすべり台で小さくはねて、転がり、少し行ったり来たりして止まる
+- 🔊 New: clicks that follow how hard balls hit, a soft rattle while the cage turns, and a rolling sound on the chute<br>
+  当たった強さで変わるカチカチ、回っているあいだのがらんがらん、すべり台のコロコロ
+- 🔍 New: zoom buttons at the bottom right (－ / 1× / ＋ / 🙋 / ⛶); 🙋 brings the machine to the middle<br>
+  右下に拡大ボタン（－／1×／＋／🙋／⛶）。🙋 でガラガラをまん中へ
+- ⛶ New: fullscreen + landscape; in landscape the top buttons move to the right side, larger<br>
+  全画面・横向き。横向きでは上のボタンを右の余白に大きく
+- Fixed: balls kept spinning in place while the cage was still<br>
+  ガラガラが止まっているのに、球がその場で回りつづけていた問題
+- No change: which ball comes out, cards and auto-mark stay the same<br>
+  出る球・カード・自動マークは変わらない
+
+### 🪙 Coin Toss v3 — 2026-12-18
+A coin that feels real. / 本当っぽいコイン
+- 🪙 New: a metal sheen sweeps across the coin as it turns, with a thicker rim<br>
+  回るたびに金属の光の帯が流れる。ふちに厚み
+- 🪙 Changed: the shadow blurs and fades the higher the coin goes<br>
+  高く上がるほど、影がぼやけて薄くなる
+- 🪙 Changed: up to six bounces, lower each time; edge hits can slide sideways and reverse the spin<br>
+  はねるのは最大6回、だんだん低く。ふちから当たると横にすべって、回る向きが変わることも
+- 🔊 Changed: each clink changes pitch and volume with the impact; the final wobble gets faster and finer<br>
+  当たる強さで「チン」の高さと大きさが変わる。最後の「くわんくわん」はだんだん速く細かく
+- 🤚 New: tap while it bounces or wobbles to catch it — the face that's up is the result<br>
+  はねている・くわんくわん回っているあいだに押すと、パシッとつかめる（上の面が結果）
+- 🎨 New: 🪙 button to pick the coin color — Gold, Cyan or Firefly (remembered)<br>
+  🪙 ボタンでコインの色を選べる：金・シアン・蛍火（選んだ色を覚えておく）
+- 🔍 New: zoom buttons at the bottom right (－ / 1× / ＋ / 🙋 / ⛶) and fullscreen + landscape; the coin and buttons fit one screen in landscape<br>
+  右下に拡大ボタン（－／1×／＋／🙋／⛶）と全画面・横向き。横向きでコインとボタンが1画面に収まる
+- No change: the odds of heads, tails and a coin on its edge stay the same<br>
+  表・裏・立つ確率は変わらない
+
 ### 🃏 High & Low v1.1 — 2026-12-17
 Easier on phones. / スマホで遊びやすく
 - 🔍 New: zoom buttons at the bottom right (－ / 1× / ＋ / 🙋 / ⛶), 1× to 2.5×; 🙋 brings the two cards (VS) to the middle; your zoom is remembered<br>
